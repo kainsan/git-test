@@ -1,0 +1,3 @@
+Day la file text mau.
+Ban co the sua them 1 dong de test `git diff`.
+
