@@ -8,7 +8,7 @@ function formatUser(name, role) {
 
 function printUsers(users) {
   users.forEach((user, index) => {
-    console.log(`Khanh Admin ${index + 1}: ${formatUser(user.name, user.role)}`);
+    console.log(`Nam Admin ${index + 1}: ${formatUser(user.name, user.role)}`);
   });
 }
 
